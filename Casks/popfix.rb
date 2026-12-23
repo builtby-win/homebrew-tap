@@ -1,6 +1,6 @@
 cask "popfix" do
-  version "0.3.2"
-  sha256 "d3695663cfd7603155c895790a605d714261a6c9ab3a84d104fa69a25e3ba103"
+  version "0.3.3"
+  sha256 "0d5873f016b385cdd9f7a660c6c3ac6da63a2a1ebfe4d99733353134d2df4d14"
 
   url "https://github.com/builtby-win/macos-pop-fix/releases/download/v#{version}/PopFix.zip"
   name "PopFix"
